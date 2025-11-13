@@ -1,0 +1,18 @@
+{
+  "Excel Column Name 1": "SharePointFieldName1",
+  "Excel Column Name 2": "SharePointFieldName2",
+  "Employee Name": "Title",
+  "Email Address": "Email",
+  "Department": "Department",
+  "Start Date": "StartDate",
+  "Phone": "PhoneNumber",
+
+  "_comments": {
+    "description": "This file maps Excel column names to SharePoint List field internal names",
+    "usage": "The keys are the exact column names from your Excel file, and the values are the internal field names in your SharePoint List",
+    "example_1": "If Excel has 'Full Name' and SharePoint has 'Title', map it as: 'Full Name': 'Title'",
+    "example_2": "If Excel has 'Email' and SharePoint has 'EmailAddress', map it as: 'Email': 'EmailAddress'",
+    "note": "If column names match exactly between Excel and SharePoint, you don't need to include them in this mapping",
+    "finding_internal_names": "To find SharePoint internal field names: Go to List Settings > Click on the column name > Look at the URL for 'Field=InternalFieldName'"
+  }
+}

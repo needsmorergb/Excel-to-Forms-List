@@ -1,0 +1,13 @@
+{
+  "sharepoint_site_url": "https://yourtenant.sharepoint.com/sites/yoursite",
+  "list_name": "YourListName",
+  "username": "user@yourtenant.onmicrosoft.com",
+  "password": "YourPassword",
+  "comments": {
+    "security_note": "For production use, consider using environment variables or credential managers instead of storing passwords in this file",
+    "site_url_example": "Full URL to your SharePoint site, e.g., https://contoso.sharepoint.com/sites/HR",
+    "list_name_example": "The display name of your SharePoint List, e.g., 'Employee Data' or 'Survey Responses'",
+    "username_example": "Your SharePoint Online username, typically your email address",
+    "password_alternative": "You can also use environment variables: SP_USERNAME and SP_PASSWORD"
+  }
+}

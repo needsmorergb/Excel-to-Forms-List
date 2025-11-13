@@ -1,0 +1,12 @@
+# Python dependencies for Excel to SharePoint List import
+
+# Excel file handling
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# SharePoint authentication and API calls
+requests>=2.31.0
+requests-ntlm>=1.2.0
+
+# Optional: For enhanced Excel features
+xlrd>=2.0.1
